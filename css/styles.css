@@ -475,3 +475,25 @@ summary {
     justify-content: space-between;
   }
 }
+
+/* ==========================================================================
+   DESKTOP MONITOR (1024px and up)
+   ========================================================================== */
+@media (min-width: 1024px) {
+  .section {
+    padding-block: 5rem;
+  }
+
+  .about-grid,
+  .services-grid,
+  .faq-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .testimonial-card {
+    flex: 1 1 0;
+  }
+}
