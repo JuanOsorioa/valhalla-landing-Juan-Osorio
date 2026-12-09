@@ -1,4 +1,8 @@
+/* ==========================================================================
+   TOKENS (Design system variables & layout metrics)
+   ========================================================================== */
 :root {
+  /* Colors */
   --color-bg: #0d121c;
   --color-surface: #1c2333;
   --color-footer: #1e293b;
@@ -8,13 +12,19 @@
   --color-on-accent: #0d121c;
   --color-error: #ff6b6b;
 
-  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  /* Typography */
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radii & layout */
   --radius-pill: 999px;
   --radius-card: 24px;
   --container-max: 1200px;
-  --gutter: 1.25rem; /* 20px en móvil */
+  --gutter: 1.25rem;
 }
 
+/* ==========================================================================
+   BASELINE (Reset & base element rules)
+   ========================================================================== */
 *,
 *::before,
 *::after {
@@ -33,7 +43,7 @@ body {
   font-weight: 400;
   color: var(--color-text);
   background-color: var(--color-bg);
-  overflow-x: hidden; /* Evita desbordes accidentales en 320px–375px */
+  overflow-x: hidden;
 }
 
 img {
@@ -52,4 +62,16 @@ summary {
 :focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 3px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
