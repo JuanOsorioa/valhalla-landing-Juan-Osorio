@@ -425,3 +425,53 @@ summary {
 .back-to-top:focus-visible {
   color: var(--color-accent);
 }
+
+/* ==========================================================================
+   TABLET (768px and up)
+   ========================================================================== */
+@media (min-width: 768px) {
+  :root {
+    --gutter: 2rem;
+  }
+
+  .section {
+    padding-block: 4.25rem;
+  }
+
+  /* Expand navigation cleanly on tablet and wider */
+  .mobile-menu .menu-toggle {
+    display: none;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 0;
+    gap: 1.5rem;
+  }
+
+  .subscribe-form {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .pill-input {
+    flex: 1;
+  }
+
+  .testimonials-header {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .testimonial-card {
+    flex: 0 0 calc(50% - 0.5rem);
+  }
+
+  .footer-content {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
